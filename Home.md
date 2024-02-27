@@ -1,1 +1,1 @@
-Welcome to the pyAMPP wiki!
+Welcome to the Python Automatic Model Production Pipeline (pyAMPP) wiki!
