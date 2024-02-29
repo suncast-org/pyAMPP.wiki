@@ -6,7 +6,9 @@
 
 Inputs: Time, position of bounding box and spatial resolution of the model. 
 
-Outputs: ?
+These get validated.
+
+Outputs: Nothing
 
 ## Step 2
 
